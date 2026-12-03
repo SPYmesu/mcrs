@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:add",
+  "left": {
+    "type": "minecraft:lerp",
+    "alpha": "pfaumc:overworld/gorge_outer",
+    "first": "pfaumc:overworld/vanilla_terrain",
+    "second": {
+      "type": "minecraft:lerp",
+      "alpha": {
+        "type": "minecraft:gradient",
+        "axis": "y",
+        "from_coordinate": 32,
+        "from_value": 0.0,
+        "to_coordinate": 40,
+        "to_value": 1.0
+      },
+      "first": "pfaumc:overworld/vanilla_terrain",
+      "second": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:mul",
+          "left": {
+            "type": "minecraft:add",
+            "left": "pfaumc:overworld/gorge_surface",
+            "right": {
+              "type": "minecraft:mul",
+              "left": {
+                "type": "minecraft:gradient",
+                "axis": "y",
+                "from_coordinate": -64,
+                "from_value": -64.0,
+                "to_coordinate": 320,
+                "to_value": 320.0
+              },
+              "right": -1.0
+            }
+          },
+          "right": 0.2
+        },
+        "min": -1.0,
+        "max": 1.0
+      }
+    }
+  },
+  "right": {
+    "type": "minecraft:beardifier"
+  }
+}

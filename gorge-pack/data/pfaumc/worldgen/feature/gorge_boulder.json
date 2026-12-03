@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:block_blob",
+  "state": "minecraft:mossy_cobblestone",
+  "can_place_on": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:gravel",
+      "minecraft:stone",
+      "minecraft:deepslate"
+    ]
+  }
+}

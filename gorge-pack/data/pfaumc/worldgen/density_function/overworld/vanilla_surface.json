@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:mul",
+    "left": {
+      "type": "minecraft:add",
+      "left": "minecraft:overworld/offset",
+      "right": 1.0
+    },
+    "right": 128.0
+  }
+}

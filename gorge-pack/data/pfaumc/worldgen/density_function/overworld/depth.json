@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:lerp",
+  "alpha": "pfaumc:overworld/gorge_mask",
+  "first": "minecraft:overworld/depth",
+  "second": {
+    "type": "minecraft:mul",
+    "left": {
+      "type": "minecraft:add",
+      "left": {
+        "type": "minecraft:spline",
+        "spline": {
+          "coordinate": {
+            "type": "minecraft:abs",
+            "input": "minecraft:overworld/ridges"
+          },
+          "points": [
+            {
+              "location": 0.0,
+              "value": 59.0,
+              "derivative": 0.0
+            },
+            {
+              "location": 0.13,
+              "value": 59.0,
+              "derivative": 0.0
+            },
+            {
+              "location": 0.1315,
+              "value": 128.0,
+              "derivative": 0.0
+            }
+          ]
+        }
+      },
+      "right": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:gradient",
+          "axis": "y",
+          "from_coordinate": -64,
+          "from_value": -64.0,
+          "to_coordinate": 320,
+          "to_value": 320.0
+        },
+        "right": -1.0
+      }
+    },
+    "right": 0.0078125
+  }
+}
